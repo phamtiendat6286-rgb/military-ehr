@@ -1,0 +1,54 @@
+
+> military-ehr@0.0.0 lint
+> eslint . --report-unused-disable-directives --max-warnings 0
+
+
+C:\Users\ravil\military-ehr\src\App copy.jsx
+  12:9  error  Using target="_blank" without rel="noreferrer" (which implies rel="noopener") is a security risk in older browsers: see https://mathiasbynens.github.io/rel-noopener/#recommendations  react/jsx-no-target-blank
+  15:9  error  Using target="_blank" without rel="noreferrer" (which implies rel="noopener") is a security risk in older browsers: see https://mathiasbynens.github.io/rel-noopener/#recommendations  react/jsx-no-target-blank
+
+C:\Users\ravil\military-ehr\src\App.jsx
+    1:27   error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u              no-unused-vars
+  117:33   error  'doc' is missing in props validation                                                          react/prop-types
+  117:38   error  'onClose' is missing in props validation                                                      react/prop-types
+  124:28   error  'doc.name' is missing in props validation                                                     react/prop-types
+  126:88   error  'doc.name' is missing in props validation                                                     react/prop-types
+  138:22   error  'doc.name' is missing in props validation                                                     react/prop-types
+  139:44   error  'doc.name' is missing in props validation                                                     react/prop-types
+  146:99   error  'doc.id' is missing in props validation                                                       react/prop-types
+  159:51   error  'doc.name' is missing in props validation                                                     react/prop-types
+  185:87   error  'doc.extractedText' is missing in props validation                                            react/prop-types
+  185:101  error  'doc.extractedText.substring' is missing in props validation                                  react/prop-types
+  194:28   error  'doc' is missing in props validation                                                          react/prop-types
+  194:33   error  'onClose' is missing in props validation                                                      react/prop-types
+  198:26   error  'doc.extractedText' is missing in props validation                                            react/prop-types
+  250:20   error  'doc.extractedText' is missing in props validation                                            react/prop-types
+  364:21   error  'setSortOrder' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  739:21   error  'id' is missing in props validation                                                           react/prop-types
+  739:25   error  'icon' is missing in props validation                                                         react/prop-types
+  739:37   error  'label' is missing in props validation                                                        react/prop-types
+
+C:\Users\ravil\military-ehr\src\main.jsx
+    1:27   error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u              no-unused-vars
+  117:33   error  'doc' is missing in props validation                                                          react/prop-types
+  117:38   error  'onClose' is missing in props validation                                                      react/prop-types
+  124:28   error  'doc.name' is missing in props validation                                                     react/prop-types
+  126:88   error  'doc.name' is missing in props validation                                                     react/prop-types
+  138:22   error  'doc.name' is missing in props validation                                                     react/prop-types
+  139:44   error  'doc.name' is missing in props validation                                                     react/prop-types
+  146:99   error  'doc.id' is missing in props validation                                                       react/prop-types
+  159:51   error  'doc.name' is missing in props validation                                                     react/prop-types
+  185:87   error  'doc.extractedText' is missing in props validation                                            react/prop-types
+  185:101  error  'doc.extractedText.substring' is missing in props validation                                  react/prop-types
+  194:28   error  'doc' is missing in props validation                                                          react/prop-types
+  194:33   error  'onClose' is missing in props validation                                                      react/prop-types
+  198:26   error  'doc.extractedText' is missing in props validation                                            react/prop-types
+  250:20   error  'doc.extractedText' is missing in props validation                                            react/prop-types
+  364:21   error  'setSortOrder' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  739:21   error  'id' is missing in props validation                                                           react/prop-types
+  739:25   error  'icon' is missing in props validation                                                         react/prop-types
+  739:37   error  'label' is missing in props validation                                                        react/prop-types
+
+тЬЦ 40 problems (40 errors, 0 warnings)
+  2 errors and 0 warnings potentially fixable with the `--fix` option.
+

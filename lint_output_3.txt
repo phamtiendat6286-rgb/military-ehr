@@ -1,0 +1,12 @@
+
+> military-ehr@0.0.0 lint
+> eslint . --report-unused-disable-directives --max-warnings 0
+
+
+C:\Users\ravil\military-ehr\src\App.jsx
+  644:13  error    'interimTranscript' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                  no-unused-vars
+  678:6   warning  React Hook React.useEffect has missing dependencies: 'isListening' and 'stopListeningAndSend'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+  721:9   error    'handleSend' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                         no-unused-vars
+
+тЬЦ 3 problems (2 errors, 1 warning)
+

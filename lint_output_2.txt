@@ -1,0 +1,10 @@
+
+> military-ehr@0.0.0 lint
+> eslint . --report-unused-disable-directives --max-warnings 0
+
+
+C:\Users\ravil\military-ehr\src\App.jsx
+  574:39  error  Parsing error: Unexpected token }
+
+тЬЦ 1 problem (1 error, 0 warnings)
+
